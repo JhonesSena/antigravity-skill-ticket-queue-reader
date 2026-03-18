@@ -1,0 +1,39 @@
+# Configuração do Banco de Dados
+banco:
+  tipo: mysql  # Opções: mysql, postgresql, sqlite, sqlserver
+  host: localhost
+  porta: 3306
+  nome: helpdesk
+  usuario: root
+  senha: ""
+  tabela: chamados
+
+# Mapeamento dos campos (adapte para sua tabela)
+campos:
+  id: id
+  titulo: titulo
+  cliente: cliente
+  prioridade: prioridade
+  status: status
+  data_abertura: data_abertura
+  descricao: descricao
+
+# Mapeamento de prioridades (ordem de exibição)
+mapeamento_prioridade:
+  urgente: 1
+  alta: 2
+  media: 3
+  baixa: 4
+
+# Status que devem ser considerados "abertos"
+status_abertos:
+  - aberto
+  - em_andamento
+  - pendente
+  - aguardando
+
+# Configurações de exibição
+display:
+  max_titulo: 50  # Tamanho máximo do título
+  mostrar_descricao: false
+  mostrar_tempo_aberto: true
